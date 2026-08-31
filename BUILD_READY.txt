@@ -1,0 +1,7 @@
+Lily Xiaozhi Android - build-ready source
+- Flutter pinned by GitHub Actions: 3.47.2 stable
+- Android Gradle Plugin: 8.9.1
+- Gradle: 8.11.1
+- App minSdk: 24
+- opus_flutter NDK minSdk compatibility suppression: 21
+- Workflow does NOT run `flutter create`, so Android configuration is not overwritten.
